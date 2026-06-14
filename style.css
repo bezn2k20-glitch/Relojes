@@ -1,0 +1,365 @@
+/* CSS - Chronos Elite Luxury Theme */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+body {
+    font-family: Georgia, Cambria, 'Times New Roman', serif;
+    color: #f1f5f9;
+    background: #0b0f19;
+    line-height: 1.5;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+/* HEADER */
+header.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #111827;
+    color: #fff;
+    border-bottom: 4px solid #d4af37;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #d4af37;
+    text-transform: uppercase;
+}
+
+.primary-nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.primary-nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.primary-nav a:hover {
+    color: #d4af37;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    margin: 1.5rem 0;
+}
+
+.hero_img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 14px;
+    filter: brightness(45%);
+}
+
+.hero_content {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    color: #fff;
+    max-width: 500px;
+}
+
+.hero_content h1 {
+    font-size: 2.2rem;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.hero_content p {
+    font-size: 1rem;
+    margin: 0 0 1.5rem 0;
+    color: #cbd5e1;
+}
+
+/* BOTONES */
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #0f172a;
+    padding: .6rem 1.5rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    border: 2px solid #d4af37;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #d4af37;
+}
+
+/* CONTENIDO GRID */
+.content {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 1.5rem;
+    margin: 2.5rem 0;
+}
+
+@media (max-width: 768px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+
+h2 {
+    font-size: 1.75rem;
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #374151;
+    padding-bottom: 0.5rem;
+}
+
+/* TARJETAS */
+.cursos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #d4af37;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card_content {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card_content h3 {
+    margin: 0.5rem 0;
+    font-size: 1.15rem;
+    color: #ffffff;
+}
+
+.card_content p {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+}
+
+.card_content .btn {
+    background: #1e293b;
+    color: #fff;
+    border-color: #374151;
+    text-align: center;
+}
+
+.card_content .btn:hover {
+    background: #d4af37;
+    color: #0f172a;
+    border-color: #d4af37;
+}
+
+.tag {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #0f172a; 
+    background-color: #d4af37;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    width: max-content;
+}
+
+/* ASIDE */
+.site-aside {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    padding: 1rem;
+    height: max-content;
+}
+
+.site-aside h3 {
+    color: #d4af37;
+    margin-top: 0;
+}
+
+.site-aside p {
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+.aside_cta {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.aside_cta .btn {
+    background: #d4af37;
+    color: #0f172a;
+    border: 2px solid #d4af37;
+    text-align: center;
+}
+
+.aside_cta .btn:hover {
+    background: transparent;
+    color: #d4af37;
+}
+
+/* MULTIMEDIA */
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.media-box {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    padding: 1.25rem;
+}
+
+.media-box h3 {
+    margin-top: 0;
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+video, audio, iframe {
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 1rem;
+}
+
+iframe {
+    aspect-ratio: 16/9;
+}
+
+/* FORMULARIO */
+.contacto-section {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.contact-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 500px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #cbd5e1;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    padding: .6rem;
+    border: 1px solid #374151;
+    background: #1f2937;
+    color: #fff;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: 2px solid #d4af37;
+}
+
+.btn-submit {
+    background: #d4af37;
+    color: #0f172a;
+    border: none;
+    padding: .75rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background: #b8932e;
+}
+
+/* FOOTER */
+.site-footer {
+    background: #111827;
+    border-top: 1px solid #1f2937;
+    color: #9ca3af;
+    padding: 1.5rem 0;
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 3rem;
+}
